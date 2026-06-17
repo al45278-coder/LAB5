@@ -4,13 +4,65 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Laboratorio 5</title>
+
+    <style>
+
+        table{
+            border: 5px solid black;
+            width: 100%;
+        }
+
+        td{
+            border: 5px solid yellow;
+            text-align: center;
+        }
+
+        #encabezado{
+            background-color: aqua;
+            color: white;
+        }
+
+        table td:first-child{
+            background-color: aqua;
+            color: white;
+        }
+
+        table tr:nth-child(odd){
+            background-color: gainsboro;
+        }
+
+        /* Color para labels */
+        table td label{
+            color: royalblue;
+        }
+
+
+        /* Hover en labels */
+        table td label:hover{
+            color: red;
+            font-style: italic;
+            cursor: pointer;
+        }
+
+
+        /* Hover en inputs */
+        table td input[type="text"]:hover,
+        table td input[type="number"]:hover,
+        table td input[type="email"]:hover{
+            background-color: lightcyan;
+        }
+
+
+    </style>
 </head>
 
 <body>
 
-    <table border="1" width="100%">
+<form action="">
 
-        <tr>
+    <table border="1">
+
+        <tr id="encabezado">
             <td>ID</td>
             <td>Nombre</td>
             <td>Apellido</td>
@@ -24,9 +76,14 @@
             <td>Elizalde</td>
             <td>ricardo@gmail.com</td>
             <td>
-                <input type="radio" name="opcion1" value="1ro"> 1ro
-                <input type="radio" name="opcion1" value="2do"> 2do
-                <input type="radio" name="opcion1" value="3ro"> 3ro
+                <input type="radio" name="opcion1" value="1ro">
+                <label>1ro</label>
+
+                <input type="radio" name="opcion1" value="2do">
+                <label>2do</label>
+
+                <input type="radio" name="opcion1" value="3ro">
+                <label>3ro</label>
             </td>
         </tr>
 
@@ -37,7 +94,7 @@
             <td>arturo@gmail.com</td>
             <td>
                 <select>
-                    <option>Seleccione un opcion</option>
+                    <option>Seleccione una opción</option>
                     <option>1ro</option>
                     <option>2do</option>
                     <option>3ro</option>
@@ -51,9 +108,14 @@
             <td>Ricardo</td>
             <td>jesed@gmail.com</td>
             <td>
-                <input type="checkbox" value="Ajedrez"> Ajedrez <br>
-                <input type="checkbox" value="Futbol"> Futbol <br>
-                <input type="checkbox" value="Maraton"> Maraton
+                <input type="checkbox" value="Ajedrez">
+                <label>Ajedrez</label><br>
+
+                <input type="checkbox" value="Futbol">
+                <label>Futbol</label><br>
+
+                <input type="checkbox" value="Maraton">
+                <label>Maratón</label>
             </td>
         </tr>
 
@@ -63,9 +125,14 @@
             <td>Lagunes</td>
             <td>jp@gmail.com</td>
             <td>
-                <input type="radio" name="opcion2" value="1ro"> 1ro
-                <input type="radio" name="opcion2" value="2do"> 2do
-                <input type="radio" name="opcion2" value="3ro"> 3ro
+                <input type="radio" name="opcion2" value="1ro">
+                <label>1ro</label>
+
+                <input type="radio" name="opcion2" value="2do">
+                <label>2do</label>
+
+                <input type="radio" name="opcion2" value="3ro">
+                <label>3ro</label>
             </td>
         </tr>
 
@@ -76,10 +143,10 @@
             <td>claudia@gmail.com</td>
             <td>
                 <select>
-                    <option>Seleccione un opcion</option>
+                    <option>Seleccione una opción</option>
                     <option>Ajedrez</option>
                     <option>Futbol</option>
-                    <option>Maraton</option>
+                    <option>Maratón</option>
                 </select>
             </td>
         </tr>
@@ -90,24 +157,30 @@
             <td><input type="text"></td>
             <td><input type="email"></td>
             <td>
-                <input type="radio" name="opcion3" value="1ro"> 1ro
-                <input type="radio" name="opcion3" value="2do"> 2do
-                <input type="radio" name="opcion3" value="3ro"> 3ro
+                <input type="radio" name="opcion3" value="1ro">
+                <label>1ro</label>
+
+                <input type="radio" name="opcion3" value="2do">
+                <label>2do</label>
+
+                <input type="radio" name="opcion3" value="3ro">
+                <label>3ro</label>
             </td>
         </tr>
 
         <tr>
             <td colspan="5">(r) Derechos Reservados Mauricio Vera</td>
         </tr>
-         <tr>
-                <td colspan="5" align="center">
-                    <input type="submit" value="Enviar datos">
-                </td>
-            </tr>
 
-        </table>
+        <tr>
+            <td colspan="5" align="center">
+                <input type="submit" value="Enviar datos">
+            </td>
+        </tr>
 
-    </form>
+    </table>
+
+</form>
 
 </body>
 </html>
